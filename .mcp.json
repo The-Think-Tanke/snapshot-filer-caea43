@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "snapshot-filer-tools": {
+      "command": "node",
+      "args": [
+        "./tools/mcp-server.js"
+      ],
+      "env": {
+        "SNAPSHOT_FILER_TOKEN": "${SNAPSHOT_FILER_TOKEN}"
+      }
+    }
+  }
+}
